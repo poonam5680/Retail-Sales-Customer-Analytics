@@ -6,7 +6,7 @@ This project is an end-to-end Retail Sales Analytics solution that demonstrates 
 
 The objective is to transform raw retail transaction data into meaningful KPIs and visualizations that help business stakeholders understand sales performance, customer behavior, product performance, and regional trends.
 
-The project combines Python, PostgreSQL, SQL, and data visualization techniques to build a scalable analytics pipeline. The final phase will include an interactive Power BI dashboard.
+The project combines Python, PostgreSQL, SQL, and data visualization techniques to build a scalable analytics pipeline. And an interactive Power BI dashboard built to analyze revenue, profitablity, sales performance, customer behavior, and product performance.
 
 ---
 
@@ -55,7 +55,7 @@ KPI Views
 Python Visualizations
         │
         ▼
-Power BI Dashboard (Coming Soon)
+Power BI Dashboard
 ```
 
 ---
@@ -71,7 +71,8 @@ Power BI Dashboard (Coming Soon)
 * Plotly
 * Jupyter Notebook
 * Git & GitHub
-* Power BI (Planned)
+* Power BI
+* DAX
 
 ---
 
@@ -111,6 +112,7 @@ Retail-Sales-Customer-Analytics/
 ├── reports/
 │
 ├── powerbi/
+│   ├── retail_sales_customer_analytics.pbix
 │
 ├── README.md
 ├── requirements.txt
@@ -235,6 +237,57 @@ Examples include:
 ### Profit Distribution
 ![Profit Distribution](images/Profit_distribution.png)
 
+---
+
+## Power BI Dashboard
+
+An interactive power BI dashboard was created with four report pages:
+
+### Executive Dashboard
+* Total Revenue
+* Total Profit
+* Total Orders
+* Profit Margin
+* Monthly Revenue and Profit Trends
+* Sales by Region and Category
+
+![Executive Dashboard](images/executive_dashboard.jpg)
+
+### Sales Analysis
+* Sales by State and City
+* Monthly and Quarterly Sales Trends
+* Top 10 Products by Revenue
+
+![Sales Analysis](images/sales_dashboard.jpg)
+
+### Customer Analysis
+* Top Customers by Revenue
+* Revenue by Customer Segment
+* Customer Sales Distribution
+* Repeat Customers
+* Average Order Value
+
+![Customer Analysis](images/customer_dashboard.jpg)
+
+### product & Profitability Analysis
+* Top Products by Revenue
+* Bottom Products by Profit
+* Profit by Category
+* Discount vs Profit Analysis
+* Quantity Sold
+
+![Product Analysis](images/product_dashboard.jpg)
+
+### DAX
+
+Created interactive KPI measures using DAX for:
+* Total Revenue
+* Total Profit
+* Total Orders
+* Profit Margin
+* Average Order Value
+* Repeat Customers
+* Total Quantity Sold
 
 ---
 
@@ -252,18 +305,7 @@ Completed:
 * SQL Analysis
 * KPI Creation
 * Python Data Analysis
-
-In Progress:
-
-* Power BI Dashboard Development
-
-Planned Enhancements:
-
-* Interactive Power BI Dashboard
-* Executive KPI Dashboard
-* Forecasting
-* Customer Segmentation Analysis
-* Advanced Business Insights
+* Power BI Dashboard
 
 ---
 
@@ -300,20 +342,6 @@ Generate visualizations:
 ```bash
 python python/kpi_analysis.py
 ```
-
----
-
-## Future Work
-
-The next phase of this project will focus on building an interactive Power BI dashboard featuring:
-
-* Executive KPI Cards
-* Revenue Analysis
-* Product Performance
-* Regional Performance
-* Customer Insights
-* Profitability Analysis
-* Interactive Filters and Slicers
 
 ---
 
